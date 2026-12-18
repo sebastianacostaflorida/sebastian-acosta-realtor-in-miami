@@ -1,0 +1,856 @@
+
+<style>
+/* ===== SEBASTIAN ACOSTA BLOG DESIGN ===== */
+.sa-blog {
+    --navy: #142b46;
+    --gold: #b99a62;
+    --light: #f5f3ef;
+    --text: #454b53;
+    --border: #e6e1d8;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text);
+    font-size: 16px;
+    line-height: 1.85;
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+.sa-blog * {
+    box-sizing: border-box;
+}
+
+.sa-blog h1,
+.sa-blog h2,
+.sa-blog h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: var(--navy);
+    line-height: 1.3;
+}
+
+.sa-blog h1 {
+    font-size: clamp(30px, 4vw, 43px);
+    text-align: center;
+    margin: 0 0 15px;
+}
+
+.sa-blog h2 {
+    font-size: 28px;
+    margin: 0 0 18px;
+}
+
+.sa-blog h3 {
+    font-size: 21px;
+    margin: 24px 0 10px;
+}
+
+.sa-blog p {
+    margin: 0 0 18px;
+}
+
+.sa-blog .sa-subtitle {
+    text-align: center;
+    color: #777;
+    font-size: 17px;
+    max-width: 850px;
+    margin: 0 auto 30px;
+}
+
+.sa-blog .sa-kicker {
+    text-align: center;
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+/* FEATURE IMAGE + CTA */
+
+.sa-blog .sa-hero {
+    display: grid;
+    grid-template-columns: 1.45fr 0.85fr;
+    gap: 22px;
+    margin: 30px 0 38px;
+    align-items: stretch;
+}
+
+.sa-blog .sa-feature-image {
+    width: 100%;
+    height: 100%;
+    min-height: 340px;
+    max-height: 430px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+}
+
+.sa-blog .sa-cta {
+    background: var(--navy);
+    border-radius: 12px;
+    padding: 32px 27px;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.sa-blog .sa-cta:before {
+    content: "";
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    border: 1px solid rgba(185,154,98,.4);
+    border-radius: 50%;
+    top: -100px;
+    right: -75px;
+}
+
+.sa-blog .sa-cta-label {
+    color: #d6b77e;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.sa-blog .sa-cta h2 {
+    color: #fff;
+    font-size: 27px;
+    margin-bottom: 14px;
+}
+
+.sa-blog .sa-cta p {
+    color: #e1e6ed;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.sa-blog .sa-phone {
+    color: #e2c58f;
+    font-size: 23px;
+    font-weight: bold;
+    margin: 8px 0 20px;
+    text-decoration: none;
+}
+
+.sa-blog .sa-button {
+    display: block;
+    text-align: center;
+    text-decoration: none !important;
+    padding: 13px 18px;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 11px;
+    transition: .25s ease;
+}
+
+.sa-blog .sa-button-call {
+    background: var(--gold);
+    color: #fff !important;
+}
+
+.sa-blog .sa-button-learn {
+    background: transparent;
+    border: 1px solid #c4a875;
+    color: #fff !important;
+}
+
+.sa-blog .sa-button:hover {
+    transform: translateY(-3px);
+    opacity: .9;
+}
+
+/* INTRODUCTION */
+
+.sa-blog .sa-intro {
+    background: var(--light);
+    border-left: 4px solid var(--gold);
+    padding: 25px 28px;
+    border-radius: 5px;
+    margin-bottom: 35px;
+}
+
+/* CONTENT SECTIONS */
+
+.sa-blog .sa-section {
+    margin: 42px 0;
+}
+
+.sa-blog .sa-heading {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    margin-bottom: 20px;
+}
+
+.sa-blog .sa-number {
+    background: var(--gold);
+    color: white;
+    min-width: 39px;
+    height: 39px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.sa-blog .sa-heading h2 {
+    margin: 2px 0 0;
+}
+
+.sa-blog .sa-divider {
+    height: 1px;
+    background: linear-gradient(to right, var(--gold), transparent);
+    margin: 25px 0;
+}
+
+.sa-blog .sa-info-card {
+    background: #faf9f6;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 22px;
+    margin: 20px 0;
+}
+
+.sa-blog .sa-info-card h3 {
+    margin-top: 0;
+}
+
+.sa-blog ul,
+.sa-blog ol {
+    padding-left: 24px;
+    margin: 12px 0 23px;
+}
+
+.sa-blog li {
+    padding-left: 5px;
+    margin-bottom: 9px;
+}
+
+.sa-blog li::marker {
+    color: var(--gold);
+}
+
+.sa-blog .sa-highlight {
+    background: #f3eee4;
+    border-radius: 8px;
+    padding: 22px 25px;
+    margin: 25px 0;
+    border-left: 4px solid var(--gold);
+}
+
+.sa-blog .sa-highlight strong {
+    color: var(--navy);
+}
+
+/* PROPERTY CARDS */
+
+.sa-blog .sa-property-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin: 23px 0;
+}
+
+.sa-blog .sa-property {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,.035);
+}
+
+.sa-blog .sa-property h3 {
+    font-size: 18px;
+    margin-top: 0;
+}
+
+/* TABLE */
+
+.sa-blog .sa-table-wrap {
+    overflow-x: auto;
+    margin: 25px 0;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+}
+
+.sa-blog table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 530px;
+}
+
+.sa-blog th {
+    background: var(--navy);
+    color: #fff;
+    text-align: left;
+    padding: 15px;
+    font-size: 14px;
+}
+
+.sa-blog td {
+    padding: 14px 15px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+}
+
+.sa-blog tr:nth-child(even) td {
+    background: #f8f7f4;
+}
+
+/* CHECKLIST */
+
+.sa-blog .sa-checklist {
+    list-style: none;
+    padding-left: 0;
+}
+
+.sa-blog .sa-checklist li {
+    padding: 10px 12px 10px 38px;
+    position: relative;
+    border-bottom: 1px solid var(--border);
+}
+
+.sa-blog .sa-checklist li:before {
+    content: "✓";
+    position: absolute;
+    left: 10px;
+    color: var(--gold);
+    font-weight: bold;
+}
+
+/* FINAL CTA */
+
+.sa-blog .sa-final-cta {
+    background: linear-gradient(135deg, #142b46, #243f5d);
+    padding: 42px 25px;
+    text-align: center;
+    color: white;
+    border-radius: 12px;
+    margin: 45px 0 25px;
+}
+
+.sa-blog .sa-final-cta h2 {
+    color: white;
+    font-size: 30px;
+}
+
+.sa-blog .sa-final-cta p {
+    color: #e2e8ee;
+    max-width: 750px;
+    margin: 12px auto 20px;
+}
+
+.sa-blog .sa-final-cta .sa-phone {
+    display: block;
+}
+
+.sa-blog .sa-final-cta .sa-button {
+    max-width: 270px;
+    margin: 12px auto;
+}
+
+.sa-blog .sa-author {
+    text-align: center;
+    color: #777;
+    font-size: 13px;
+    border-top: 1px solid var(--border);
+    padding-top: 20px;
+    margin-top: 35px;
+}
+
+@media(max-width: 768px) {
+    .sa-blog .sa-hero {
+        grid-template-columns: 1fr;
+    }
+
+    .sa-blog .sa-feature-image {
+        min-height: 240px;
+        max-height: 350px;
+    }
+
+    .sa-blog .sa-property-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .sa-blog h2 {
+        font-size: 24px;
+    }
+
+    .sa-blog .sa-cta {
+        padding: 28px 23px;
+    }
+}
+
+@media(max-width: 480px) {
+    .sa-blog {
+        font-size: 15px;
+    }
+
+    .sa-blog .sa-intro {
+        padding: 19px;
+    }
+
+    .sa-blog .sa-section {
+        margin: 32px 0;
+    }
+
+    .sa-blog .sa-heading {
+        gap: 10px;
+    }
+
+    .sa-blog .sa-number {
+        min-width: 33px;
+        height: 33px;
+    }
+}
+</style>
+
+<div class="sa-blog">
+
+    <!-- BLOG TITLE -->
+    <div class="sa-kicker">Luxury Real Estate Guide | Coral Gables, Florida</div>
+
+    <h1>How the Right Realtor Coral Gables FL Can Help You Buy Your Dream Luxury Home</h1>
+
+    <p class="sa-subtitle">
+        Discover how professional real estate guidance can simplify your luxury home search, help you evaluate properties, and move confidently toward your next home in Coral Gables.
+    </p>
+
+    <!-- FEATURE IMAGE + CALL TO ACTION -->
+    <div class="sa-hero">
+
+        <div>
+            <img
+                class="sa-feature-image"
+                src="https://i.ibb.co/5W9YfX28/Luxury-Realtor-Miami.jpg"
+                alt="Luxury real estate and professional Realtor serving Coral Gables Florida"
+                loading="eager">
+        </div>
+
+        <div class="sa-cta">
+            <div class="sa-cta-label">Your Luxury Home Journey Starts Here</div>
+
+            <h2>Find Your Dream Home in Coral Gables</h2>
+
+            <p>
+                Looking for an exceptional property in Coral Gables? Get personalized real estate guidance from Sebastian Acosta, Global Real Estate Advisor.
+            </p>
+
+            <a class="sa-phone" href="tel:+13052446222">
+                (305) 244-6222
+            </a>
+
+            <a class="sa-button sa-button-call" href="tel:+13052446222">
+                Call Us Now
+            </a>
+
+            <a class="sa-button sa-button-learn"
+               href="https://www.sebastianacosta.com/area/coral-gables"
+               target="_blank"
+               rel="noopener">
+                Learn More About Coral Gables →
+            </a>
+        </div>
+
+    </div>
+
+    <!-- INTRODUCTION -->
+    <div class="sa-intro">
+        Buying a luxury home is about more than finding an impressive property. It is about choosing a location that complements your lifestyle, understanding the value of your investment, and making a confident decision that supports your long-term goals.
+
+        <p>
+            In a desirable community like Coral Gables, Florida, finding the right property requires thoughtful planning and professional real estate guidance. Whether you are searching for an elegant Mediterranean-style residence, a contemporary estate, a waterfront property, or a beautifully designed family home, having an experienced Realtor Coral Gables FL can make the entire buying experience more efficient and rewarding.
+        </p>
+
+        <p>
+            Sebastian Acosta, Global Real Estate Advisor, provides personalized real estate guidance for buyers exploring luxury opportunities in South Florida.
+        </p>
+    </div>
+
+    <!-- SECTION 1 -->
+    <section class="sa-section">
+
+        <div class="sa-heading">
+            <span class="sa-number">01</span>
+            <h2>Why Coral Gables Is an Attractive Destination for Luxury Homebuyers</h2>
+        </div>
+
+        <p>
+            Coral Gables has a distinctive character that appeals to buyers seeking an upscale residential environment in South Florida. Known for its beautiful architecture, tree-lined streets, landscaped surroundings, and established residential communities, the city offers an appealing combination of sophistication and everyday convenience.
+        </p>
+
+        <p>
+            The area features a variety of residential properties, ranging from charming historic homes to expansive estates and modern luxury residences. This diversity allows buyers to explore different architectural styles, property sizes, and living environments according to their individual requirements.
+        </p>
+
+        <p>
+            Its location within the greater Miami area also provides convenient access to business districts, dining destinations, shopping, cultural attractions, and recreational opportunities.
+        </p>
+
+        <div class="sa-highlight">
+            <strong>Why professional guidance matters:</strong>
+            A knowledgeable Real Estate Agent Coral Gables FL can help narrow down suitable locations and property options instead of wasting valuable time exploring homes that do not match your expectations.
+        </div>
+
+    </section>
+
+    <div class="sa-divider"></div>
+
+    <!-- SECTION 2 -->
+    <section class="sa-section">
+
+        <div class="sa-heading">
+            <span class="sa-number">02</span>
+            <h2>How the Right Realtor Coral Gables FL Simplifies Your Home Search</h2>
+        </div>
+
+        <p>
+            Finding the right luxury property can involve several important decisions. Property features, location, pricing, neighborhood characteristics, and future plans all influence whether a particular home is the right choice.
+        </p>
+
+        <h3>1. Understanding Your Lifestyle and Property Requirements</h3>
+
+        <p>
+            Every luxury homebuyer has different expectations. Some buyers prioritize privacy and spacious outdoor areas, while others prefer contemporary interiors, architectural details, waterfront settings, or proximity to everyday amenities.
+        </p>
+
+        <p>Your property search may include the following requirements:</p>
+
+        <ul class="sa-checklist">
+            <li>Preferred property size and number of bedrooms.</li>
+            <li>Architectural style and interior design preferences.</li>
+            <li>Private swimming pools, gardens, and outdoor entertainment areas.</li>
+            <li>Waterfront access or desirable surrounding views.</li>
+            <li>Home offices, guest accommodations, and additional living spaces.</li>
+            <li>Preferred neighborhoods and proximity to local amenities.</li>
+        </ul>
+
+        <h3>2. Accessing Suitable Luxury Homes and Property Opportunities</h3>
+
+        <p>
+            Not every property will meet your expectations, even if it appears attractive in photographs. A successful home search requires looking beyond online listings and evaluating how a property fits your actual requirements.
+        </p>
+
+        <p>
+            When exploring Homes for Sale in Coral Gables FL, a Realtor can help you identify relevant opportunities based on your budget, preferred features, and location preferences. This includes reviewing available listings, comparing property characteristics, arranging private showings, and helping you evaluate different residential options.
+        </p>
+
+        <h3>3. Understanding Property Values and Market Conditions</h3>
+
+        <p>
+            Luxury real estate purchases involve significant financial commitments. Therefore, understanding how a property is priced is an essential part of the buying process.
+        </p>
+
+        <p>
+            A knowledgeable real estate professional can help you evaluate comparable property sales, listing prices, location characteristics, property condition, and other relevant factors.
+        </p>
+
+        <p>
+            This guidance is particularly useful when comparing Coral Gables Luxury Properties, where architectural design, land size, property condition, privacy, and location can influence pricing.
+        </p>
+
+    </section>
+
+    <div class="sa-divider"></div>
+
+    <!-- SECTION 3 -->
+    <section class="sa-section">
+
+        <div class="sa-heading">
+            <span class="sa-number">03</span>
+            <h2>Exploring Coral Gables Luxury Properties That Match Your Expectations</h2>
+        </div>
+
+        <p>
+            One of the biggest advantages of buying in Coral Gables is the variety of residential styles available. The right property depends on how you want to live, what features matter most, and which surroundings best complement your lifestyle.
+        </p>
+
+        <div class="sa-property-grid">
+
+            <div class="sa-property">
+                <h3>Mediterranean and Spanish-Style Residences</h3>
+                <p>
+                    Coral Gables is particularly associated with Mediterranean Revival and Spanish-inspired architecture. These homes often feature distinctive exterior details, elegant entrances, decorative finishes, and thoughtfully designed outdoor spaces.
+                </p>
+            </div>
+
+            <div class="sa-property">
+                <h3>Contemporary Luxury Homes</h3>
+                <p>
+                    Contemporary residences offer open floor plans, expansive windows, refined finishes, and indoor-outdoor living spaces. Buyers may also find smart-home features, modern kitchens, private pools, and entertainment areas.
+                </p>
+            </div>
+
+            <div class="sa-property">
+                <h3>Waterfront and Estate Properties</h3>
+                <p>
+                    Buyers seeking additional privacy, expansive grounds, or waterfront surroundings may want to explore estate-style and waterfront residences with distinctive settings and amenities.
+                </p>
+            </div>
+
+        </div>
+
+        <p>
+            A qualified Realtor can help you compare these property types and identify opportunities that align with your priorities.
+        </p>
+
+    </section>
+
+    <div class="sa-divider"></div>
+
+    <!-- SECTION 4 -->
+    <section class="sa-section">
+
+        <div class="sa-heading">
+            <span class="sa-number">04</span>
+            <h2>What to Look for When Reviewing Coral Gables Real Estate Listings</h2>
+        </div>
+
+        <p>
+            Online property listings are useful for discovering available homes, but photographs and brief descriptions rarely tell the complete story.
+        </p>
+
+        <p>
+            When reviewing Coral Gables Real Estate Listings, it is important to evaluate several factors before deciding whether a property deserves a closer look.
+        </p>
+
+        <div class="sa-table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Evaluation Factor</th>
+                        <th>What Buyers Should Consider</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td><strong>Location</strong></td>
+                        <td>Neighborhood surroundings, accessibility, nearby amenities, and traffic patterns.</td>
+                    </tr>
+
+                    <tr>
+                        <td><strong>Property Condition</strong></td>
+                        <td>Roof, plumbing, electrical systems, air conditioning, and structural elements.</td>
+                    </tr>
+
+                    <tr>
+                        <td><strong>Layout and Design</strong></td>
+                        <td>Floor plan, privacy, gathering spaces, storage, and functionality.</td>
+                    </tr>
+
+                    <tr>
+                        <td><strong>Ownership Costs</strong></td>
+                        <td>Property taxes, insurance, maintenance, and applicable association fees.</td>
+                    </tr>
+
+                    <tr>
+                        <td><strong>Long-Term Plans</strong></td>
+                        <td>How well the property supports your lifestyle and future requirements.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h3>Location and Neighborhood Characteristics</h3>
+
+        <p>
+            Consider the property's surroundings, accessibility, nearby amenities, traffic patterns, and general residential environment. Even properties with similar features can offer very different living experiences depending on their locations.
+        </p>
+
+        <h3>Property Condition and Maintenance</h3>
+
+        <p>
+            A visually impressive home may still require repairs, renovations, or ongoing maintenance. Pay attention to the roof, plumbing, electrical systems, air conditioning, structural elements, and other important components. A professional home inspection can help uncover issues that may not be immediately visible.
+        </p>
+
+        <h3>Layout, Design, and Functionality</h3>
+
+        <p>
+            A luxury property should complement your everyday routine. Consider whether the floor plan provides sufficient privacy, comfortable gathering spaces, practical storage, and suitable areas for working or entertaining.
+        </p>
+
+        <h3>Long-Term Ownership Considerations</h3>
+
+        <p>
+            Think beyond the initial purchase. Property taxes, insurance, maintenance expenses, association fees where applicable, and potential renovation costs should all be considered when evaluating affordability.
+        </p>
+
+    </section>
+
+    <div class="sa-divider"></div>
+
+    <!-- SECTION 5 -->
+    <section class="sa-section">
+
+        <div class="sa-heading">
+            <span class="sa-number">05</span>
+            <h2>How a Realtor Helps You Negotiate a Better Home Purchase</h2>
+        </div>
+
+        <p>
+            Negotiation is one of the most important stages of purchasing a luxury property. The goal is not simply to secure the lowest possible price but to reach an agreement that reflects the property's value and your purchasing objectives.
+        </p>
+
+        <h3>Evaluating the Asking Price</h3>
+
+        <p>
+            Your Realtor can review comparable sales, property features, current listing information, and other relevant details to help determine whether the asking price appears reasonable.
+        </p>
+
+        <h3>Preparing a Competitive Offer</h3>
+
+        <p>
+            A strong offer involves more than the purchase amount. Financing arrangements, contingencies, deposit requirements, closing timelines, and other contractual terms can influence the seller's decision.
+        </p>
+
+        <h3>Managing Counteroffers</h3>
+
+        <p>
+            Sellers may respond with revised terms or a different purchase price. Having professional representation helps you evaluate these changes and decide how to proceed without losing sight of your priorities.
+        </p>
+
+        <h3>Protecting Your Interests</h3>
+
+        <p>
+            Your Realtor can help coordinate communication, documentation, inspections, and important transaction milestones. Legal and contractual questions should also be reviewed with qualified professionals, including an attorney where appropriate.
+        </p>
+
+    </section>
+
+    <div class="sa-divider"></div>
+
+    <!-- SECTION 6 -->
+    <section class="sa-section">
+
+        <div class="sa-heading">
+            <span class="sa-number">06</span>
+            <h2>Important Steps Before Purchasing a Luxury Home in Coral Gables</h2>
+        </div>
+
+        <p>
+            Before committing to a property, take time to prepare financially and understand the purchase process. The following checklist can help you approach your home search more confidently.
+        </p>
+
+        <div class="sa-info-card">
+
+            <h3>Your Luxury Homebuying Checklist</h3>
+
+            <ul class="sa-checklist">
+                <li><strong>Establish Your Budget:</strong> Determine your comfortable purchasing range, including closing expenses and ongoing ownership costs.</li>
+
+                <li><strong>Explore Financing Options:</strong> Speak with a qualified mortgage professional if you intend to finance your purchase.</li>
+
+                <li><strong>Define Your Priorities:</strong> Identify essential property features and distinguish them from optional preferences.</li>
+
+                <li><strong>Review Property Documentation:</strong> Examine relevant disclosures, permits, ownership information, and other available records.</li>
+
+                <li><strong>Arrange a Professional Inspection:</strong> Understand the property's physical condition before moving forward.</li>
+
+                <li><strong>Evaluate Insurance Requirements:</strong> Investigate property insurance availability, coverage, and potential costs.</li>
+
+                <li><strong>Review Contract Terms:</strong> Make sure you understand the purchase agreement, deadlines, contingencies, and closing requirements.</li>
+            </ul>
+
+        </div>
+
+        <p>
+            Taking these steps can help you make a more informed decision and reduce the likelihood of unexpected complications.
+        </p>
+
+    </section>
+
+    <div class="sa-divider"></div>
+
+    <!-- SECTION 7 -->
+    <section class="sa-section">
+
+        <div class="sa-heading">
+            <span class="sa-number">07</span>
+            <h2>Why Work with Sebastian Acosta as Your Coral Gables Real Estate Advisor?</h2>
+        </div>
+
+        <p>
+            Choosing a Realtor is an important part of your homebuying journey. You want someone who understands your objectives, communicates clearly, and provides guidance that reflects your individual requirements.
+        </p>
+
+        <p>
+            Sebastian Acosta, Global Real Estate Advisor with One Sotheby's International Realty, brings a personalized approach to luxury real estate representation across the Miami market.
+        </p>
+
+        <p>
+            His approach centers on understanding what buyers are looking for and helping them explore opportunities that align with their property preferences and lifestyle goals.
+        </p>
+
+        <p>
+            Whether you are relocating, purchasing a primary residence, exploring a second home, or considering a luxury real estate investment, having professional guidance can make the process more manageable.
+        </p>
+
+        <div class="sa-info-card">
+            <h3>Personalized Real Estate Guidance</h3>
+
+            <ul>
+                <li>Understanding your property requirements and lifestyle preferences.</li>
+                <li>Identifying suitable luxury real estate opportunities.</li>
+                <li>Arranging property showings and helping compare available homes.</li>
+                <li>Providing guidance throughout the negotiation process.</li>
+                <li>Helping coordinate important stages of the purchase transaction.</li>
+            </ul>
+        </div>
+
+        <p>
+            For buyers exploring Coral Gables, personalized attention and a well-planned search can make a meaningful difference when choosing a home.
+        </p>
+
+    </section>
+
+    <!-- FINAL CTA -->
+    <div class="sa-final-cta">
+
+        <div class="sa-cta-label">Sebastian Acosta | Global Real Estate Advisor</div>
+
+        <h2>Ready to Find Your Dream Luxury Home in Coral Gables FL?</h2>
+
+        <p>
+            Your dream home should reflect more than your preferred architectural style or property size. It should provide the comfort, functionality, location, and lifestyle you want to enjoy for years to come.
+        </p>
+
+        <p>
+            Whether you are searching for a Mediterranean-inspired estate, a contemporary luxury residence, or a distinctive waterfront property, the right professional guidance can help you move forward with confidence.
+        </p>
+
+        <p>
+            Connect with Sebastian Acosta to discuss your real estate goals and explore available opportunities in Coral Gables.
+        </p>
+
+        <a class="sa-phone" href="tel:+13052446222">
+            (305) 244-6222
+        </a>
+
+        <a class="sa-button sa-button-call" href="tel:+13052446222">
+            Call Sebastian Acosta Now
+        </a>
+
+        <a class="sa-button sa-button-learn"
+           href="https://www.sebastianacosta.com/area/coral-gables"
+           target="_blank"
+           rel="noopener">
+            Explore Coral Gables Real Estate →
+        </a>
+
+    </div>
+
+    <div class="sa-author">
+        <strong>Sebastian Acosta</strong><br>
+        Global Real Estate Advisor | One Sotheby's International Realty<br>
+        Miami, Florida | (305) 244-6222
+    </div>
+
+</div>
